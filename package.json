@@ -1,0 +1,14 @@
+{
+  "name": "fanz-preset-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot FANZ PRESET menggunakan Fonnte",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
